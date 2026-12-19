@@ -1,0 +1,10 @@
+{
+  "name": "healthy-everyday-kitchen",
+  "displayName": "Healthy Everyday Kitchen",
+  "version": "1.0.0",
+  "description": "Chef-created real-food recipes, dinner ideas, weekly meal plans and aisle-grouped shopping lists from Healthy Everyday Kitchen.",
+  "author": { "name": "Peter Evans Chef Pty Limited", "email": "support@healthyeverydaykitchen.com" },
+  "homepage": "https://healthyeverydaykitchen.com",
+  "keywords": ["recipes", "meal planning", "real food", "cooking"],
+  "logo": "assets/icon.png"
+}
